@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aux Antipodes — Le monde à table, rue Sainte</title>
+<meta name="description" content="Aux Antipodes, cuisine fusion brésilienne, thaï et japonaise au 26 rue Sainte, Marseille. Maquette de démonstration.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=DM+Sans:wght@400..700&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="demo-banner">Maquette de démonstration<span class="hide-sm"> — site non officiel, proposé à Aux Antipodes</span></div>
+
+<header class="site-header">
+  <a class="brand" href="#top"><img class="logo" src="img/logo.png" alt="Aux Antipodes" width="1274" height="748"></a>
+  <nav class="top-nav" aria-label="Principal">
+    <a href="#menu">Carte ▾</a>
+    <a href="#about">Le resto</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Aux Antipodes,<span class="script">le monde à table.</span></h1>
+      <a class="pill pill-black" href="#menu" style="--r:-3deg">Voir la carte</a>
+    </div>
+
+    <div class="burger-zone">
+      <div class="burger-lean">
+        <img class="burger bob" src="img/hero.png" alt="Le bœuf tataki d’Aux Antipodes">
+      </div>
+
+      <a class="sticker sticker-red" href="#plats" style="--r:-7deg">Bœuf tataki ›</a>
+
+      <div class="seal" aria-hidden="true">
+        <svg class="seal-ring" viewBox="0 0 200 200">
+          <defs><path id="sealPath" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs>
+          <circle cx="100" cy="100" r="97" fill="#171310" stroke="#f6efe2" stroke-width="3"/>
+          <text><textPath href="#sealPath" textLength="474">BRÉSIL · THAÏLANDE · JAPON · RUE SAINTE ·</textPath></text>
+          <g fill="none" stroke="#fff" stroke-width="3"><circle cx="100" cy="100" r="24"/><ellipse cx="100" cy="100" rx="11" ry="24"/><path d="M76 100h48"/></g>
+        </svg>
+      </div>
+    </div>
+
+    <svg class="wave" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,220 L0,196 C420,206 920,160 1440,0 L1440,220 Z" fill="#f6efe2"/>
+    </svg>
+  </section>
+
+  <!-- ESCALES -->
+  <section class="sheet mascot" data-bg="blue">
+    <div class="mascot-head">
+      <h2>Un tour du monde<br>sans quitter Marseille,</h2>
+      <span class="tag pop tag-green" style="--r:-8deg;--i:0;left:-6%;top:-12%">BRÉSIL</span>
+      <span class="tag pop tag-red" style="--r:6deg;--i:1;right:-4%;top:-6%">THAÏLANDE</span>
+      <span class="tag pop tag-black" style="--r:-4deg;--i:2;left:-10%;bottom:4%">JAPON</span>
+      <span class="tag pop tag-yellow" style="--r:9deg;--i:3;right:-8%;bottom:-8%">VIEUX-PORT</span>
+    </div>
+    <p class="script mascot-line">des produits frais, des épices d’ailleurs<br>et toutes les escales dans l’assiette.</p>
+    <a class="pill pill-black" href="#about" style="--r:-2deg">Découvrir le resto</a>
+    <div class="ride"><img class="mascot-img" src="img/item-daube.png" alt="" loading="lazy"></div>
+  </section>
+
+  <!-- WORDS -->
+  <section class="sheet words" data-bg="black" aria-label="Nos saveurs">
+    <div class="row"><div class="track">Tataki Ceviche Poulpe Citron&nbsp;vert Coco Mangue Fait&nbsp;maison</div></div>
+    <div class="row"><div class="track">Gingembre Teriyaki Ananas Coriandre Caipirinha Herbes&nbsp;thaï Rue&nbsp;Sainte</div></div>
+  </section>
+
+  <!-- MENU (filled by js/main.js) -->
+  <div id="menu"></div>
+
+  <!-- ABOUT -->
+  <section class="sheet about" id="about" data-bg="cream">
+    <div class="stamps">
+      <span class="stamp tag-yellow" style="--r:-6deg">FAIT MAISON</span>
+      <span class="stamp tag-red" style="--r:4deg">PRODUITS FRAIS</span>
+      <span class="stamp tag-green" style="--r:-3deg">TOUR DU MONDE</span>
+      <span class="stamp tag-grey" style="--r:5deg">4,7 ★ SUR GOOGLE</span>
+      <span class="stamp tag-outline" style="--r:-5deg">PENSEZ À RÉSERVER</span>
+    </div>
+    <h2>Le monde entier<br>rue Sainte</h2>
+    <p class="about-text">À deux pas du Vieux-Port, Aux Antipodes vous emmène en voyage le temps d’un repas : les saveurs du Brésil, les herbes de Thaïlande, le tataki du Japon. Des produits frais, une salle façon jungle, entre plantes, rotin et bois de palette, et une équipe aux petits soins. Un conseil : réservez, la salle se remplit vite.</p>
+    <div class="photos">
+      <img class="blob b1" src="img/lieu-1.jpg" alt="La devanture d’Aux Antipodes, rue Sainte" loading="lazy">
+      <img class="blob b2" src="img/lieu-2.jpg" alt="La salle façon jungle, suspensions en rotin" loading="lazy">
+      <img class="blob b3" src="img/lieu-3.jpg" alt="La salle, carte du monde à la craie" loading="lazy">
+    </div>
+  </section>
+
+  <!-- AVIS + CONTACT -->
+  <section class="sheet club" id="contact" data-bg="navy">
+    <div class="fan" aria-hidden="true"></div>
+    <div class="moments">
+      <p class="moments-title">Ils en parlent mieux que nous<br>@auxantipodesmarseille</p>
+      <span class="tag tag-yellow" style="--r:-6deg">BOUGEZ LA SOURIS</span>
+    </div>
+
+    <div class="newsletter">
+      <div class="nl-head">
+        <img class="logo-club" src="img/logo-blanc.png" alt="" width="1274" height="748">
+        <h2>Embarquez<br>avec nous.</h2>
+      </div>
+      <form class="nl-form" novalidate>
+        <label class="sr" for="email">Adresse e-mail</label>
+        <input id="email" type="email" name="email" placeholder="votre@email.fr" required autocomplete="email">
+        <button class="pill pill-red" type="submit">S’inscrire</button>
+        <p class="nl-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <footer class="foot">
+      <p>Aux Antipodes | 26 rue Sainte, 13001 Marseille | <a href="tel:+33652749744">06 52 74 97 44</a></p>
+      <p>© 2026 Aux Antipodes. Maquette de démonstration. <a href="#">Mentions légales</a> | <a href="#">Cookies</a></p>
+    </footer>
+
+    <div class="outro" aria-hidden="true"><span class="outro-text">aux antipodes. <b>le monde à table.</b></span></div>
+  </section>
+</main>
+
+<nav class="rail" aria-label="Rubriques de la carte"></nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>
